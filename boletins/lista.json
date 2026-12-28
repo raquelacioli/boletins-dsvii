@@ -1,0 +1,26 @@
+[
+  {
+    "agravo": "Antirrábico",
+    "titulo": "Atendimento antirrábico humano",
+    "numero": "50",
+    "ano": 2026,
+    "periodo": "Semanas epidemiológicas 1 a 50, de 04/01 a 19/12/2026",
+    "publicado": "2026-12-28T13:29:49-03:00",
+    "arquivo": "boletins/antirrabico-2026-se50.pdf",
+    "capa": "boletins/antirrabico-2026-se50.jpg",
+    "destaques": [
+      [
+        "1.041",
+        "atendimentos até a SE 50, 2,2% a mais que no mesmo período de 2025"
+      ],
+      [
+        "96,3%",
+        "dos atendimentos foram por cães e gatos"
+      ],
+      [
+        "223",
+        "atendimentos em Nova Descoberta, o bairro com mais registros"
+      ]
+    ]
+  }
+]
