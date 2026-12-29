@@ -19,7 +19,7 @@ const EQUIPE = [
   ["Andressa Lima Cavalcante", "Supervisão da Atenção Básica e Vigilância em Saúde", "fotos/andressa.jpg"],
   ["Fabio Diogo da Silva", "Chefe de Divisão Distrital de Vigilância à Saúde", "fotos/fabio.jpg"],
   ["Michele Diniz", "Coordenação de Vigilância Epidemiológica", "fotos/michele.jpg"],
-  ["Raquel Acioli", "Sanitarista e desenvolvedora do aplicativo", "fotos/raquel.jpg"],
+  ["Raquel Acioli", "Sanitarista", "fotos/raquel.jpg"],
   ["Ana Beatriz", "Sanitarista", "fotos/ana-beatriz.jpg"],
   ["Maria Luiza", "Sanitarista", "fotos/maria-luiza.jpg"],
   ["Rita de Sá", "Enfermeira", "fotos/rita.jpg"],
