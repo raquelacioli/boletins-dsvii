@@ -1,5 +1,29 @@
 [
   {
+    "agravo": "Arboviroses",
+    "titulo": "Arboviroses: dengue, chikungunya e zika",
+    "numero": "50",
+    "ano": 2026,
+    "periodo": "Semanas epidemiológicas 1 a 50, de 04/01 a 19/12/2026",
+    "destaques": [
+      [
+        "491",
+        "casos prováveis de dengue até a SE 50, 16% a menos que no mesmo período de 2025"
+      ],
+      [
+        "46",
+        "casos prováveis de chikungunya até a SE 50, 51% a menos que no mesmo período de 2025"
+      ],
+      [
+        "0",
+        "casos prováveis de zika até a SE 50"
+      ]
+    ],
+    "publicado": "2026-12-30T12:59:15-03:00",
+    "arquivo": "boletins/arboviroses-2026-se50.pdf",
+    "capa": "boletins/arboviroses-2026-se50.jpg"
+  },
+  {
     "agravo": "Antirrábico",
     "titulo": "Atendimento antirrábico humano",
     "numero": "50",
@@ -20,30 +44,6 @@
       [
         "223",
         "atendimentos em Nova Descoberta, o bairro com mais registros"
-      ]
-    ]
-  },
-  {
-    "agravo": "Arboviroses",
-    "titulo": "Arboviroses: dengue, chikungunya e zika",
-    "numero": "50",
-    "ano": 2026,
-    "periodo": "Semanas epidemiológicas 1 a 50, de 04/01 a 19/12/2026",
-    "publicado": "2026-12-28T20:01:46-03:00",
-    "arquivo": "boletins/arboviroses-2026-se50.pdf",
-    "capa": "boletins/arboviroses-2026-se50.jpg",
-    "destaques": [
-      [
-        "491",
-        "casos prováveis de dengue até a SE 50, 16% a menos que no mesmo período de 2025"
-      ],
-      [
-        "46",
-        "casos prováveis de chikungunya, 51% a menos que no mesmo período de 2025"
-      ],
-      [
-        "0",
-        "casos prováveis de zika: as 226 notificações foram descartadas"
       ]
     ]
   }
