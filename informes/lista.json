@@ -1,0 +1,20 @@
+[
+  {
+    "id": "20261230100954-teste-cuidados-com-a-dengue-no-periodo-de-chuvas",
+    "tipo": "Orientação",
+    "agravo": "Arboviroses",
+    "titulo": "TESTE: Cuidados com a dengue no período de chuvas",
+    "resumo": "Este é um informe de teste do site, sem relação com a situação atual do território. No período de chuvas, a água parada favorece o mosquito Aedes aegypti.",
+    "acoes": [
+      "Notificar todo caso suspeito",
+      "Orientar as famílias a eliminar água parada nas visitas dos ACS",
+      "Reforçar os sinais de alarme, como dor abdominal intensa, vômitos persistentes e sangramento"
+    ],
+    "notificar": "Texto de teste. Dúvidas: Vigilância Epidemiológica do DS VII, WhatsApp (81) 99216-1125",
+    "link": "https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/d/dengue",
+    "validade": "2026-12-31",
+    "assina": "Vigilância Epidemiológica do DS VII",
+    "arquivo": "informes/20261230100954-teste-cuidados-com-a-dengue-no-periodo-de-chuvas-101036.pdf",
+    "publicado": "2026-12-30T10:10:36-03:00"
+  }
+]
