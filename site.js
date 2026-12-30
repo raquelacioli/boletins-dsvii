@@ -56,6 +56,53 @@
     .then((d) => mostra(d.filter((b) => local(b.arquivo))))
     .catch(() => { $("#ultimo").textContent = "Não foi possível carregar os boletins. Atualize a página em alguns minutos."; });
 
+  // ---------------------------------------------------------------- informes (informes/lista.json, escrita pelo portal)
+  const TIPOS = { "Alerta": "alerta", "Orientação": "orientacao", "Nota técnica": "nota-tecnica", "Treinamento": "treinamento", "Aviso": "aviso-tipo" };
+  const br = (d) => String(d).slice(0, 10).split("-").reverse().join("/");
+  const linhas = (t) => esc(t).replace(/&#13;/g, "").replace(/&#10;|\n/g, "<br>");
+  const anexo = (f) => /^informes\/[\w-]+\.pdf$/.test(f || "");
+  const externo = (l) => /^https:\/\/[^\s"'<>]+$/.test(l || "");
+  const ancora = (i) => `informe-${String(i.id).replace(/[^\w-]/g, "")}`;
+  const informe = (i) => {
+    const pagina = `${location.origin}${location.pathname}#${ancora(i)}`;
+    const zap = `https://wa.me/?text=${encodeURIComponent(`${i.tipo} da Vigilância do DS VII: ${i.titulo}\n${pagina}`)}`;
+    return `<article class="informe ${TIPOS[i.tipo] || ""}" id="${ancora(i)}">
+      <p class="selo"><b>${esc(i.tipo)}</b> ${esc(i.agravo || "")}</p><h3>${esc(i.titulo)}</h3><p>${linhas(i.resumo)}</p>
+      ${(i.acoes || []).length ? `<h4>O que a equipe precisa fazer</h4><ol>${i.acoes.map((a) => `<li>${esc(a)}</li>`).join("")}</ol>` : ""}
+      ${i.notificar ? `<p><b>Notificação e contato:</b> ${linhas(i.notificar)}</p>` : ""}
+      <div class="botoes">${anexo(i.arquivo) ? `<a class="botao" href="${esc(i.arquivo)}" target="_blank" rel="noopener">Abrir o PDF</a>` : ""}
+      ${externo(i.link) ? `<a class="botao claro" href="${esc(i.link)}" target="_blank" rel="noopener">Ver o documento oficial</a>` : ""}
+      <a class="botao claro" href="${esc(zap)}" target="_blank" rel="noopener">Enviar no WhatsApp</a></div>
+      <p class="nota">Publicado em ${br(i.publicado)}${i.atualizado ? `, corrigido em ${br(i.atualizado)}` : ""}${i.validade ? `. Vale até ${br(i.validade)}` : ""}${i.assina ? `. ${esc(i.assina)}` : ""}</p></article>`;
+  };
+  const mostraInformes = (dados) => {
+    const hoje = new Date().toLocaleDateString("sv-SE", { timeZone: "America/Recife" });
+    const ordem = dados.filter((i) => i && i.id && i.titulo && i.resumo && i.publicado).sort((a, b) => String(b.publicado).localeCompare(String(a.publicado)));
+    if (!ordem.length) return;
+    const vale = (i) => !i.validade || i.validade >= hoje;
+    const alertas = ordem.filter((i) => vale(i) && i.tipo === "Alerta");
+    const vigentes = [...alertas, ...ordem.filter((i) => vale(i) && i.tipo !== "Alerta")];
+    const antigos = ordem.filter((i) => !vale(i));
+    $("#informes").hidden = $("#menu-informes").hidden = false;
+    $("#vigentes").innerHTML = vigentes.map(informe).join("") || "<p>Nenhum informe em vigor no momento.</p>";
+    $("#anteriores").hidden = !antigos.length;
+    $("#anteriores div").innerHTML = antigos.map(informe).join("");
+    $("#alerta").hidden = !alertas.length;
+    $("#alerta").innerHTML = alertas.map((i) => `<a href="#${ancora(i)}"><b>Alerta</b> <span>${esc(i.titulo)}</span></a>`).join("");
+    // link recebido no WhatsApp: o informe só existe agora, então rola até ele
+    const alvo = location.hash.startsWith("#informe") && document.getElementById(location.hash.slice(1));
+    if (alvo) {
+      if (alvo.closest("details")) $("#anteriores").open = true;
+      alvo.scrollIntoView();
+    }
+  };
+  // 404 = ainda não há informes; a seção continua escondida
+  if (window.INFORMES) mostraInformes(window.INFORMES);
+  else if (!window.BOLETINS) fetch("informes/lista.json", { cache: "no-cache" })
+    .then((r) => (r.ok ? r.json() : []))
+    .then(mostraInformes)
+    .catch(() => {});
+
   $("#pessoas").innerHTML = EQUIPE.map(([n, f, foto]) => `<li>${foto ? `<img src="${esc(foto)}" alt="${esc(n)}">`
     : `<svg viewBox="0 0 96 96" aria-hidden="true"><path d="M48 54c-20 0-32 12-34 42h68c-2-30-14-42-34-42z"/><circle cx="48" cy="36" r="18"/></svg>`}<b>${esc(n)}</b><span>${esc(f)}</span></li>`).join("");
 }

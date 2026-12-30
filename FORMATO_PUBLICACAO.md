@@ -25,3 +25,20 @@ Regras:
 - Mesmo `arquivo` já na lista: **substituir** a entrada (boletim corrigido), nunca duplicar. O `publicado` novo faz o navegador baixar o PDF novo.
 - Ler a `lista.json` do GitHub na hora de publicar e partir desse commit. Se o ramo tiver mudado, ler de novo e repetir.
 - Só vão ao site o PDF, a capa e a lista. Nunca banco, planilha ou cópia da série.
+
+# Informes
+
+`informes/lista.json` (lista JSON, criada pelo portal no primeiro informe) e, se houver anexo, `informes/<id>-<hora>.pdf`, num único commit.
+
+| Campo | |
+|---|---|
+| `id`, `titulo`, `resumo`, `publicado` | obrigatórios; `publicado` é a data do primeiro envio, em ISO 8601 |
+| `tipo` | `Alerta`, `Orientação`, `Nota técnica`, `Treinamento` ou `Aviso` |
+| `agravo`, `notificar`, `assina` | textos opcionais |
+| `acoes` | opcional; lista de frases, uma por ação |
+| `link` | opcional; só `https://` |
+| `validade` | opcional, `AAAA-MM-DD`; no dia seguinte o informe vai para "Informes anteriores" |
+| `arquivo` | opcional; PDF na pasta `informes/` |
+| `atualizado` | data da última correção |
+
+Alertas em vigor aparecem também numa faixa vermelha no alto da página. Nunca publicar dado de paciente.

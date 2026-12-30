@@ -6,14 +6,15 @@
 <title>Vigia DS VII: boletins epidemiológicos</title>
 <meta name="description" content="Boletins epidemiológicos do Distrito Sanitário VII, Recife/PE, em PDF.">
 <link rel="icon" href="imagens/marca.svg">
-<link rel="stylesheet" href="estilo.css?v=77c71abe">
+<link rel="stylesheet" href="estilo.css?v=ac4604d6">
 </head>
 <body>
 <header>
   <a class="marca" href="#inicio"><img src="imagens/marca.svg" alt="">Vigia DS VII</a>
-  <nav aria-label="Seções"><a href="#boletins">Boletins</a><a href="#historia">História</a><a href="#equipe">Equipe</a></nav>
+  <nav aria-label="Seções"><a href="#informes" id="menu-informes" hidden>Informes</a><a href="#boletins">Boletins</a><a href="#historia">História</a><a href="#equipe">Equipe</a></nav>
 </header>
 <main>
+<div id="alerta" role="region" aria-label="Alerta da vigilância" hidden></div>
 <section class="abertura" id="inicio">
   <img src="imagens/morro.svg" alt="Ilustração do Morro da Conceição: casas coloridas subindo o morro até a imagem de Nossa Senhora da Conceição">
   <div>
@@ -21,6 +22,12 @@
     <p>Os dados da vigilância do nosso território, prontos para consulta das equipes da atenção básica.</p>
     <a class="botao amarelo" href="#boletins">Ver os boletins</a>
   </div>
+</section>
+
+<section class="faixa" id="informes" hidden>
+  <h2>Informes para as equipes</h2>
+  <div id="vigentes"></div>
+  <details id="anteriores" hidden><summary>Informes anteriores</summary><div></div></details>
 </section>
 
 <section class="faixa" id="boletins">
@@ -66,6 +73,6 @@
   </div>
 </footer>
 <script src="conteudo.js?v=fc5585a2"></script>
-<script src="site.js?v=653841c4"></script>
+<script src="site.js?v=1ddb0cf2"></script>
 </body>
 </html>
