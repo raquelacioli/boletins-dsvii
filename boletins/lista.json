@@ -70,5 +70,29 @@
         "óbitos por leptospirose em 2026, letalidade de 12,5%"
       ]
     ]
+  },
+  {
+    "agravo": "Tuberculose",
+    "titulo": "Tuberculose",
+    "numero": "50",
+    "ano": 2026,
+    "periodo": "Casos diagnosticados de 2022 a 2026, até a semana epidemiológica 50",
+    "publicado": "2026-12-30T16:39:24-03:00",
+    "arquivo": "boletins/tuberculose-2026-se50.pdf",
+    "capa": "boletins/tuberculose-2026-se50.jpg",
+    "destaques": [
+      [
+        "226",
+        "casos novos em 2026, 9% a mais que no mesmo período de 2025"
+      ],
+      [
+        "56%",
+        "de cura em 2025, entre os casos novos pulmonares com confirmação laboratorial"
+      ],
+      [
+        "57%",
+        "dos contatos examinados em 2025; a meta nacional é 70%"
+      ]
+    ]
   }
 ]
