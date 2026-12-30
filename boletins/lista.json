@@ -94,5 +94,29 @@
         "dos contatos examinados em 2025; a meta nacional é 70%"
       ]
     ]
+  },
+  {
+    "agravo": "Hanseníase",
+    "titulo": "Hanseníase",
+    "numero": "49",
+    "ano": 2026,
+    "periodo": "Casos diagnosticados de 2022 a 2026, até a semana epidemiológica 49",
+    "publicado": "2026-12-30T18:22:44-03:00",
+    "arquivo": "boletins/hanseniase-2026-se49.pdf",
+    "capa": "boletins/hanseniase-2026-se49.jpg",
+    "destaques": [
+      [
+        "20",
+        "casos novos em 2026, contra 19 no mesmo período de 2025"
+      ],
+      [
+        "55%",
+        "com o grau de incapacidade avaliado no diagnóstico em 2025; o esperado é 90% ou mais"
+      ],
+      [
+        "76%",
+        "dos contatos examinados na avaliação de 2025; a meta nacional é 82%"
+      ]
+    ]
   }
 ]
