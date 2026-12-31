@@ -118,5 +118,29 @@
         "dos contatos examinados na avaliação de 2025; a meta nacional é 82%"
       ]
     ]
+  },
+  {
+    "agravo": "Sífilis",
+    "titulo": "Sífilis: adquirida, em gestantes e congênita",
+    "numero": "51",
+    "ano": 2026,
+    "periodo": "Casos diagnosticados de 2022 a 2026, até a semana epidemiológica 51",
+    "publicado": "2026-12-31T12:28:26-03:00",
+    "arquivo": "boletins/sifilis-2026-se51.pdf",
+    "capa": "boletins/sifilis-2026-se51.jpg",
+    "destaques": [
+      [
+        "388",
+        "casos de sífilis adquirida em 2026, 12% a menos que no mesmo período de 2025"
+      ],
+      [
+        "89",
+        "gestantes com sífilis por mil nascidos vivos em 2025"
+      ],
+      [
+        "22",
+        "casos de sífilis congênita por mil nascidos vivos em 2025"
+      ]
+    ]
   }
 ]
