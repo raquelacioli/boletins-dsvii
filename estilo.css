@@ -79,6 +79,14 @@ dd { font-size: 1rem; line-height: 1.35; }
 #anteriores { margin-top: 26px; }
 #anteriores summary { cursor: pointer; font-weight: 700; color: var(--azul); padding: 10px 0; margin-bottom: 10px; }
 
+#educacao { padding-top: 0; }
+#educacao > p { max-width: 75ch; }
+#apresentacoes { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(340px, 100%), 1fr)); gap: 28px; margin-top: 28px; }
+#apresentacoes li { border: 1px solid #d5e0ef; border-radius: 18px; overflow: hidden; }
+#apresentacoes img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; object-position: 0 0; }
+#apresentacoes li > div { padding: 22px 24px 26px; }
+#apresentacoes p { margin: 8px 0 18px; }
+
 .azul { background: #e5effb; }
 .duas { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 60px; align-items: start; }
 .duas p { margin: 8px 0 26px; max-width: 58ch; }
@@ -119,9 +127,14 @@ h4 { margin: 0 0 4px; font-size: 1.05rem; color: var(--azul); }
   #pessoas li { width: calc((100% - 48px) / 3); }
   .duas, .fim { grid-template-columns: minmax(0, 1fr); gap: 36px; }
 }
+@media (min-width: 760px) {
+  #apresentacoes li:only-child { grid-column: 1 / -1; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); align-items: center; }
+  #apresentacoes li:only-child > div { padding: 30px 44px; }
+}
 @media (max-width: 560px) {
-  header { flex-direction: column; gap: 0; padding-block: 8px 4px; }
-  html { scroll-padding-top: 110px; }
+  nav { flex-wrap: wrap; justify-content: center; gap: 0 4px; }
+  header { flex-direction: column; gap: 0; padding-block: 8px 4px; top: -46px; }
+  html { scroll-padding-top: 108px; }
   #ultimo { grid-template-columns: minmax(0, 1fr); padding: 22px; }
   .capa { width: 150px; }
   #agravos { grid-template-columns: repeat(2, minmax(0, 1fr)); }

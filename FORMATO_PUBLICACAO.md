@@ -22,6 +22,7 @@ Nomes de arquivo: só letras sem acento, números, `-` e `_`. O site ignora qual
 | `destaques` | `[["491", "casos prováveis de dengue até a SE 50"]]` | opcional; até 3 pares |
 
 Regras:
+- `corrigido` (opcional, mesma forma do `publicado`): para trocar o PDF por uma correção sem levar o boletim ao destaque do topo. O navegador baixa o PDF novo do mesmo jeito.
 - Mesmo `arquivo` já na lista: **substituir** a entrada (boletim corrigido), nunca duplicar. O `publicado` novo faz o navegador baixar o PDF novo.
 - Ler a `lista.json` do GitHub na hora de publicar e partir desse commit. Se o ramo tiver mudado, ler de novo e repetir.
 - Só vão ao site o PDF, a capa e a lista. Nunca banco, planilha ou cópia da série.

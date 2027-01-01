@@ -6,7 +6,7 @@
   const dia = (b) => iso(b).slice(0, 10).split("-").reverse().join("/");
   // só aceita arquivos da pasta "boletins"; o ?v= faz o navegador buscar de novo um PDF corrigido
   const local = (f) => /^boletins\/[\w-]+\.(pdf|jpg)$/.test(f || "");
-  const url = (b, f) => (local(f) ? `${f}?v=${encodeURIComponent(b.publicado)}` : f);
+  const url = (b, f) => (local(f) ? `${f}?v=${encodeURIComponent(b.corrigido || b.publicado)}` : f);
   const desenho = Object.fromEntries(AGRAVOS);
   const nome = (b) => `${b.titulo}, nº ${b.numero}/${b.ano}`;
   const botoes = (b) => `<div class="botoes"><a class="botao" href="${esc(url(b, b.arquivo))}" target="_blank" rel="noopener" aria-label="Abrir o PDF: ${esc(nome(b))}">Abrir o PDF</a>
@@ -32,7 +32,7 @@
     const v = lista.filter((b) => (!agravo || b.agravo === agravo) && (!ano || String(b.ano) === ano));
     $("#titulo-lista").textContent = agravo ? `Boletins: ${agravo}` : "Todos os boletins";
     $("#todos").hidden = !agravo;
-    $("#lista").innerHTML = v.map((b) => `<li><img src="imagens/${esc(desenho[b.agravo])}" alt=""><div><b>${esc(nome(b))}</b><span>${esc(b.periodo)}</span></div>${botoes(b)}</li>`).join("")
+    $("#lista").innerHTML = v.map((b) => `<li><img src="imagens/${esc(desenho[b.agravo])}" alt=""><div><b>${esc(nome(b))}</b><span>${esc(b.periodo)}${b.corrigido ? `. Corrigido em ${br(b.corrigido)}` : ""}</span></div>${botoes(b)}</li>`).join("")
       || "<li>Nenhum boletim por aqui ainda.</li>";
   };
   const anos = [...new Set(lista.map((b) => b.ano))].sort((a, b) => b - a);
@@ -102,6 +102,13 @@
     .then((r) => (r.ok ? r.json() : []))
     .then(mostraInformes)
     .catch(() => {});
+
+  $("#apresentacoes").innerHTML = APRESENTACOES.map(([t, texto, arq, v]) => {
+    const f = `${arq}?v=${encodeURIComponent(v)}`;
+    return `<li><a href="${esc(f)}" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="${esc(f.replace(".html", ".jpg"))}" alt=""></a>
+      <div><h3>${esc(t)}</h3><p>${esc(texto)}</p><div class="botoes"><a class="botao" href="${esc(f)}" target="_blank" rel="noopener" aria-label="Abrir a apresentação: ${esc(t)}">Abrir a apresentação</a>
+      <a class="botao claro" href="${esc(f)}" download="Educacao_Permanente_${esc(arq.split("/").pop())}" aria-label="Baixar a apresentação: ${esc(t)}">Baixar</a></div></div></li>`;
+  }).join("");
 
   $("#pessoas").innerHTML = EQUIPE.map(([n, f, foto]) => `<li>${foto ? `<img src="${esc(foto)}" alt="${esc(n)}">`
     : `<svg viewBox="0 0 96 96" aria-hidden="true"><path d="M48 54c-20 0-32 12-34 42h68c-2-30-14-42-34-42z"/><circle cx="48" cy="36" r="18"/></svg>`}<b>${esc(n)}</b><span>${esc(f)}</span></li>`).join("");
