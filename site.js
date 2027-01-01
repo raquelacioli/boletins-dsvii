@@ -107,7 +107,8 @@
     const f = `${arq}?v=${encodeURIComponent(v)}`;
     return `<li><a href="${esc(f)}" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="${esc(f.replace(".html", ".jpg"))}" alt=""></a>
       <div><h3>${esc(t)}</h3><p>${esc(texto)}</p><div class="botoes"><a class="botao" href="${esc(f)}" target="_blank" rel="noopener" aria-label="Abrir a apresentação: ${esc(t)}">Abrir a apresentação</a>
-      <a class="botao claro" href="${esc(f)}" download="Educacao_Permanente_${esc(arq.split("/").pop())}" aria-label="Baixar a apresentação: ${esc(t)}">Baixar</a></div></div></li>`;
+      <a class="botao claro" href="${esc(f)}" download="Educacao_Permanente_${esc(arq.split("/").pop())}" aria-label="Baixar a apresentação: ${esc(t)}">Baixar</a>
+      <a class="botao claro" href="${esc(f.replace(".html", ".pptx"))}" download="Educacao_Permanente_${esc(arq.split("/").pop().replace(".html", ".pptx"))}" aria-label="Baixar em PowerPoint: ${esc(t)}">Baixar em PowerPoint</a></div></div></li>`;
   }).join("");
 
   $("#pessoas").innerHTML = EQUIPE.map(([n, f, foto]) => `<li>${foto ? `<img src="${esc(foto)}" alt="${esc(n)}">`

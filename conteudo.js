@@ -13,15 +13,15 @@ const AGRAVOS = [
 ];
 
 // Educação Permanente: [título, texto curto, arquivo na pasta "educacao", data da versão].
-// A imagem é o mesmo nome com .jpg. Ao trocar um arquivo, mude a data, para o navegador buscar o novo.
+// A imagem é o mesmo nome com .jpg e o PowerPoint, com .pptx. Ao trocar um arquivo, mude a data, para o navegador buscar o novo.
 const APRESENTACOES = [
-  ["Atendimento antirrábico", "Da mordida ao encerramento da ficha, com calculadora das doses.", "educacao/antirrabico.html", "2027-01-01-1"],
-  ["Arboviroses", "Sinais de alarme, visita à casa e prazo de encerramento.", "educacao/arboviroses.html", "2027-01-01-1"],
-  ["Tuberculose", "Gráficos, perguntas para a equipe e um plano para imprimir.", "educacao/tuberculose.html", "2027-01-01-5"],
-  ["Leptospirose", "Suspeitar depois da enchente, tratar cedo e orientar a limpeza.", "educacao/leptospirose.html", "2027-01-01-1"],
-  ["Hanseníase", "Reconhecer os sinais, avaliar o grau e examinar os contatos.", "educacao/hanseniase.html", "2027-01-01-1"],
-  ["Sífilis", "Testar cedo, tratar a gestante e o parceiro e proteger o bebê.", "educacao/sifilis.html", "2027-01-01-1"],
-  ["Violência", "Acolher, notificar na suspeita e acionar a rede de ajuda.", "educacao/violencia.html", "2027-01-01-1"],
+  ["Atendimento antirrábico", "Da mordida ao encerramento da ficha, com calculadora das doses.", "educacao/antirrabico.html", "2027-01-01-2"],
+  ["Arboviroses", "Sinais de alarme, visita à casa e prazo de encerramento.", "educacao/arboviroses.html", "2027-01-01-2"],
+  ["Tuberculose", "Gráficos, perguntas para a equipe e um plano para imprimir.", "educacao/tuberculose.html", "2027-01-01-6"],
+  ["Leptospirose", "Suspeitar depois da enchente, tratar cedo e orientar a limpeza.", "educacao/leptospirose.html", "2027-01-01-2"],
+  ["Hanseníase", "Reconhecer os sinais, avaliar o grau e examinar os contatos.", "educacao/hanseniase.html", "2027-01-01-2"],
+  ["Sífilis", "Testar cedo, tratar a gestante e o parceiro e proteger o bebê.", "educacao/sifilis.html", "2027-01-01-2"],
+  ["Violência", "Acolher, notificar na suspeita e acionar a rede de ajuda.", "educacao/violencia.html", "2027-01-01-2"],
 ];
 
 // Equipe: [nome, função, foto]. A foto vai na pasta "fotos", por exemplo "fotos/raquel.jpg".
