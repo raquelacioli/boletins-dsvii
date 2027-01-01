@@ -15,7 +15,7 @@ const AGRAVOS = [
 // Educação Permanente: [título, texto curto, arquivo na pasta "educacao", data da versão].
 // A imagem é o mesmo nome com .jpg. Ao trocar um arquivo, mude a data, para o navegador buscar o novo.
 const APRESENTACOES = [
-  ["Tuberculose", "Apresentação interativa com 15 telas, para usar com a equipe: gráficos, perguntas e um plano para imprimir.", "educacao/tuberculose.html", "2027-01-01-2"],
+  ["Tuberculose", "Apresentação interativa com 15 telas, para usar com a equipe: gráficos, perguntas e um plano para imprimir.", "educacao/tuberculose.html", "2027-01-01-3"],
 ];
 
 // Equipe: [nome, função, foto]. A foto vai na pasta "fotos", por exemplo "fotos/raquel.jpg".
