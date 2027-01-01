@@ -23,6 +23,8 @@ nav a:hover { background: #e5effb; }
 .abertura { position: relative; height: 45vw; max-height: 800px; background: #0e3d7e; color: #fff; overflow: hidden; }
 .abertura > img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 0; }
 .abertura > div { position: absolute; left: var(--lado); top: 12%; width: min(43vw, 600px); }
+.logos { display: flex; align-items: center; gap: 26px; margin-bottom: clamp(14px, 1.8vw, 28px); }
+.logos img { height: clamp(64px, 6.4vw, 104px); }
 .abertura p { font-size: clamp(1.1rem, 1.5vw, 1.4rem); margin: 18px 0 26px; max-width: 30ch; }
 .botao { display: inline-flex; align-items: center; justify-content: center; min-height: 46px; padding: 8px 20px; border-radius: 10px; background: var(--azul); border: 2px solid var(--azul); color: #fff; font-weight: 700; text-decoration: none; white-space: nowrap; }
 .botao:hover { background: var(--medio); border-color: var(--medio); }
