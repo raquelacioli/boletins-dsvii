@@ -1,5 +1,29 @@
 [
   {
+    "agravo": "Violência",
+    "titulo": "Violência",
+    "numero": "51",
+    "ano": 2026,
+    "periodo": "Notificações de 2022 a 2026, até a semana epidemiológica 51",
+    "destaques": [
+      [
+        "593",
+        "notificações de violência em 2026"
+      ],
+      [
+        "152",
+        "de violência autoprovocada em 2026"
+      ],
+      [
+        "73%",
+        "das vítimas são mulheres e meninas, de 2022 a 2026"
+      ]
+    ],
+    "publicado": "2027-01-01T10:54:36-03:00",
+    "arquivo": "boletins/violencia-2026-se51.pdf",
+    "capa": "boletins/violencia-2026-se51.jpg"
+  },
+  {
     "agravo": "Arboviroses",
     "titulo": "Arboviroses: dengue, chikungunya e zika",
     "numero": "50",
@@ -141,30 +165,6 @@
       [
         "22",
         "casos de sífilis congênita por mil nascidos vivos em 2025"
-      ]
-    ]
-  },
-  {
-    "agravo": "Violência",
-    "titulo": "Violência",
-    "numero": "51",
-    "ano": 2026,
-    "periodo": "Notificações de 2022 a 2026, até a semana epidemiológica 51",
-    "publicado": "2027-01-01T08:42:34-03:00",
-    "arquivo": "boletins/violencia-2026-se51.pdf",
-    "capa": "boletins/violencia-2026-se51.jpg",
-    "destaques": [
-      [
-        "593",
-        "notificações de violência em 2026"
-      ],
-      [
-        "152",
-        "de violência autoprovocada em 2026"
-      ],
-      [
-        "73%",
-        "das vítimas são mulheres e meninas, de 2022 a 2026"
       ]
     ]
   }
